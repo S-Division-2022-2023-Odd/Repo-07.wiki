@@ -1,5 +1,5 @@
 # Team information  
-| sl no. | Team Members | Roll no | USN | 
+| sl no. | Team Members | Roll no | SRN | 
 | ---| ---- | --- | --- | 
 | 01 | Radhika Mundra | 1937 | 01fe22bec296 | 
 | 02 | Aishwarya Desai | 1938 | 01fe22bec297 |  
