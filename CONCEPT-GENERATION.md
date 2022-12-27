@@ -6,3 +6,17 @@
 
 ![WhatsApp Image 2022-12-27 at 14 57 54 (1)](https://user-images.githubusercontent.com/120625085/209650399-2edfd51c-71cf-48b1-b9f6-e397aaf3a1a4.jpeg)
 
+
+
+
+
+
+
+
+
+# PUGH CHART.
+
+| Objectives | Weights | 
+| ------- | ------- | 
+| Safety | 8 | 
+| 
