@@ -19,4 +19,6 @@
 | Objectives | Weights | 
 | ------- | ------- | 
 | Safety | 8 | 
-| 
+| Protbility | 3 |
+| Use of standard parts | 5 |
+| Cost | 4 | 
