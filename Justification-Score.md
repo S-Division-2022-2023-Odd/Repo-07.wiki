@@ -28,6 +28,6 @@
  |   | Portability | -3	| less portaible when compaired to the datum |	                               
  |   | Use of Standard Parts| 0	| all the products are built by usage of parts available in the market |	
  |   | Cost | 0	| it is one among the lowest ranging design |
- |   | cleaning efficiency |         |
+ |   | Cleaning efficiency |         |
                            
  	
