@@ -1,6 +1,6 @@
 
 # FUNCTION TREE.
-![WhatsApp Image 2022-12-27 at 15 25 29](https://user-images.githubusercontent.com/120625085/209649681-ea2dfa50-f914-4f2c-a2b9-d3a44a4c66ae.jpeg)
+![WhatsApp Image 2022-12-28 at 10 40 40](https://user-images.githubusercontent.com/121492480/209760876-f2ba5115-9412-4669-90e0-c0c200169f7c.jpeg)
 
 # MORPHOLOGICAL CHART.
 
