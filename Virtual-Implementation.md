@@ -1,0 +1,15 @@
+# Bill of Componenets 
+
+ | SL.NO | Components | Description | QUANTITY REQUIRED | COST in ₹ | 
+ |------ | ---------- | ---------- | ------------- | ----------|
+ | 01 | DC motor |       | 02 | 120 |
+ | 02 | IR Sensor |      |  01  | 25 | 
+ | 03 | Arduino Mega 2560 |     | 01  | 1200 |
+ | 04 |	2 channel relay module |	| 01 | 	70 |
+ | 05 |	Adaptor	 | 12v and 5v adaptor | 01 | 150 | 
+ | 06 | Acrylic sheets | thickness of 5mm | 01 | - |
+ | 07 | Nut and Bolt | 3mm  | 15 | 60 |
+ | 08 | Jumper wires | female to female and male to male| 10 and 10 | 50 |
+ | 09 | Single strand Wires red yellow and black | ---- |  20 cm each	| 40 |
+ | 10 | Buzzer  | 85db and 5v  | 01 | 80 |
+ | 11 | Bread Board | 400 points half size | 01 | 80 | 
