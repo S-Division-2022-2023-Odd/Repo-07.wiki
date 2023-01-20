@@ -29,3 +29,16 @@
  | Score(+) | 23 | 43 | 0 | 23 |
  | Score(-) | 7 | 3 | 0 | 3 |
  | Total | 35 |	15 | 40 | 0| 20 |
+
+## Design 01
+![IMG-20230120-WA0017](https://user-images.githubusercontent.com/120157626/213763018-3498f167-2f21-449c-88cd-7236c471ea4d.jpg)
+
+## Design 02
+![IMG-20230120-WA0015](https://user-images.githubusercontent.com/120157626/213763278-80dfc7dd-fc1f-4b6a-93d1-1b66f9bdda61.jpg)
+
+## Design 03
+![IMG-20230120-WA0018](https://user-images.githubusercontent.com/120157626/213763376-590df37f-a304-4cff-9ae7-2c9637877ad6.jpg)
+
+## Design 04 
+![IMG-20230120-WA0016](https://user-images.githubusercontent.com/120157626/213763534-361a5496-d3e5-4d40-9f6e-2fd7bd68bbfe.jpg)
+
