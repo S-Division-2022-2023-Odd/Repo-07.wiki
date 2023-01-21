@@ -6,10 +6,10 @@
 
 ![WhatsApp Image 2022-12-27 at 14 57 54 (1)](https://user-images.githubusercontent.com/120625085/209650399-2edfd51c-71cf-48b1-b9f6-e397aaf3a1a4.jpeg)
 
-##  PUGH CHART
+##  PUGH CHART.
 
 
-| bjectives |	Weights |
+| Objectives |	Weights |
 | ---------- | ------- |
 | Safety  | 8 |
 | Ease of use |	6 |
@@ -43,4 +43,7 @@
 ![IMG-20230120-WA0016](https://user-images.githubusercontent.com/120157626/213763534-361a5496-d3e5-4d40-9f6e-2fd7bd68bbfe.jpg)
 
 ## Selected design
+
+## Design 03
+![IMG-20230120-WA0018](https://user-images.githubusercontent.com/120157626/213763376-590df37f-a304-4cff-9ae7-2c9637877ad6.jpg)
 
